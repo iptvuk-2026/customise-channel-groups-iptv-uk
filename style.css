@@ -1,0 +1,43 @@
+:root{--board:#1e2b26;--board2:#26382f;--chalk:#f7f3e8;--paper:#f4f1e6;--ink:#22302a;--muted:#5b6a62;--yellow:#f2c14e;--pink:#ef8fa3;--mint:#8fd0c2;--line:#d8d2bd}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:#17604a} .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-header{background:var(--board);border-bottom:4px solid var(--yellow)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;gap:16px;flex-wrap:wrap}
+.brand{color:var(--chalk);text-decoration:none;font-size:1.5rem;font-weight:700;letter-spacing:.04em}.brand span{color:var(--yellow)}
+.top-nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.top-nav a{color:var(--chalk);text-decoration:none;font-family:Arial,sans-serif;font-size:.95rem}
+.top-nav .nav-cta{background:var(--yellow);color:var(--board);padding:8px 14px;border-radius:3px;font-weight:700}
+.hero{background:radial-gradient(circle at 20% 20%,var(--board2),var(--board) 65%);color:var(--chalk);padding:52px 0 44px;border-bottom:6px double var(--mint)}
+.chalk-bar{display:flex;gap:10px;flex-wrap:wrap;font-family:'Courier New',monospace;letter-spacing:.18em;font-size:.8rem}
+.chalk-bar span{border:1.5px dashed var(--mint);padding:4px 10px;border-radius:2px;color:var(--mint)}
+.chalk-bar span:nth-child(2){border-color:var(--pink);color:var(--pink)}
+.chalk-bar span:nth-child(3){border-color:var(--yellow);color:var(--yellow)}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-family:Arial,sans-serif;font-size:.82rem;color:var(--pink)}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:.3em 0}
+.lede{font-size:1.22rem;max-width:760px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 12px}
+.btn{display:inline-block;padding:12px 20px;text-decoration:none;border-radius:3px;font-family:Arial,sans-serif;font-weight:700}
+.btn-primary{background:var(--yellow);color:var(--board);box-shadow:3px 3px 0 var(--pink)}
+.btn-ghost{border:2px dashed var(--chalk);color:var(--chalk)}
+.cta-panel .btn-ghost{border-color:var(--board);color:var(--board)}
+.hero-note a{color:var(--yellow)}
+.tidy-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.tidy-strip div{border:1.5px dashed rgba(247,243,232,.55);padding:16px;background:rgba(255,255,255,.04)}
+.tidy-strip strong{display:block;color:var(--yellow);font-family:'Courier New',monospace;letter-spacing:.08em}
+.tidy-strip div:nth-child(2) strong{color:var(--mint)}.tidy-strip div:nth-child(3) strong{color:var(--pink)}
+.layout{padding:38px 20px 10px}
+article section{background:#fffdf4;border:1px solid var(--line);border-top:8px solid var(--mint);padding:26px 30px;margin:0 0 24px;box-shadow:4px 4px 0 #e3dec9;position:relative}
+article section:nth-child(3n){border-top-color:var(--yellow)}
+article section:nth-child(3n+1){border-top-color:var(--pink)}
+h2{font-size:1.65rem;line-height:1.25;margin:.1em 0 .55em}h3{font-size:1.2rem;margin:1.2em 0 .4em}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:.95rem;margin:14px 0}
+th{background:var(--board);color:var(--chalk);text-align:left;padding:10px}td{border-bottom:1px dashed var(--line);padding:10px;vertical-align:top}
+.steps{padding-left:1.4em}.steps li{margin:.55em 0}
+.cta-panel{background:var(--board)!important;color:var(--chalk);border-top-color:var(--yellow)!important}
+.cta-panel a{color:var(--yellow)}
+.explore{background:var(--board);color:var(--chalk);padding:42px 0 30px;margin-top:34px}
+.explore h2{color:var(--yellow)}.explore h3{color:var(--mint);font-family:Arial,sans-serif;font-size:.95rem;text-transform:uppercase;letter-spacing:.1em}
+.explore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+.explore ul{list-style:none;padding:0;margin:0}.explore li{margin:.42em 0}
+.explore a{color:var(--chalk);text-decoration:none}.explore a:hover{text-decoration:underline}
+.footer-note{border-top:1px dashed rgba(247,243,232,.4);padding-top:16px;color:#cfd8d1}
+@media(max-width:720px){.tidy-strip{grid-template-columns:1fr}article section{padding:20px}}
